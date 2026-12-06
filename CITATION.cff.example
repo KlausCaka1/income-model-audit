@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite this release."
+title: "Compact Income Classifiers Under Geographic and Temporal Shift"
+type: software
+authors:
+  - family-names: "REPLACE_WITH_FAMILY_NAME"
+    given-names: "REPLACE_WITH_GIVEN_NAMES"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+# Add repository-code, date-released, doi and license after confirmation.
+keywords:
+  - distribution shift
+  - income classification
+  - model auditing
+  - knowledge distillation

@@ -1,0 +1,37 @@
+benchmark,model,threshold,operating_target_rate,operating_realized_rate,calibration_slope,calibration_intercept,compact_champion,ensemble_reference
+ACS,Logistic,0.48673755,0.38980297,0.38972056,1.0164821,0.066685697,Spline additive,Histogram boosting
+ACS,Spline additive,0.48822378,0.38980297,0.38972056,0.97853855,0.064909776,Spline additive,Histogram boosting
+ACS,Pruned tree,0.44390507,0.38980297,0.45384232,0.92197494,0.015505878,Spline additive,Histogram boosting
+ACS,Histogram boosting,0.49246122,0.38980297,0.38972056,0.98393367,0.065386538,Spline additive,Histogram boosting
+ACS,Random forest,0.47920115,0.38980297,0.38972056,0.96540131,0.038045106,Spline additive,Histogram boosting
+ACS,Spline additive + protected,0.48822978,0.38980297,0.38972056,0.98416904,0.073095081,Spline additive,Histogram boosting
+ACS,Spline additive minus age,0.47709267,0.38980297,0.38972056,0.97214497,0.073082287,Spline additive,Histogram boosting
+ACS,Histogram boosting + protected,0.49003442,0.38980297,0.38972056,0.97704158,0.061234643,Spline additive,Histogram boosting
+ACS,Histogram boosting minus age,0.48371217,0.38980297,0.38972056,0.96217084,0.071887111,Spline additive,Histogram boosting
+ACS,Direct tree 8,0.4652446,0.38980297,0.43138723,0.97485029,0.03790121,Spline additive,Histogram boosting
+ACS,Hard distillation 8,0.33763361,0.38980297,0.43887226,0.55513469,-0.092766866,Spline additive,Histogram boosting
+ACS,Soft distillation 8,0.45906108,0.38980297,0.40568862,0.98342424,0.043387886,Spline additive,Histogram boosting
+ACS,Direct tree 16,0.46436507,0.38980297,0.43313373,0.96243811,0.032110056,Spline additive,Histogram boosting
+ACS,Hard distillation 16,0.43486002,0.38980297,0.41716567,0.51439057,-0.096717933,Spline additive,Histogram boosting
+ACS,Soft distillation 16,0.45705385,0.38980297,0.43537924,0.99375985,0.037482973,Spline additive,Histogram boosting
+ACS,Direct tree 32,0.41697247,0.38980297,0.45558882,0.93020391,0.015876009,Spline additive,Histogram boosting
+ACS,Hard distillation 32,0.39512171,0.38980297,0.42165669,0.48479564,-0.14001244,Spline additive,Histogram boosting
+ACS,Soft distillation 32,0.46798593,0.38980297,0.39346307,0.97462808,0.026149773,Spline additive,Histogram boosting
+Adult,Logistic,0.39369375,0.24081056,0.24079886,1.0433273,0.029955459,Spline additive,Histogram boosting
+Adult,Spline additive,0.41034674,0.24081056,0.24079886,1.0374562,0.022009921,Spline additive,Histogram boosting
+Adult,Pruned tree,0.4068893,0.24081056,0.25791726,1.0004042,-0.020020776,Spline additive,Histogram boosting
+Adult,Histogram boosting,0.41512882,0.24081056,0.24079886,0.99643689,-0.00066501051,Spline additive,Histogram boosting
+Adult,Random forest,0.40180251,0.24081056,0.24108417,1.014383,-0.0052504494,Spline additive,Histogram boosting
+Adult,Spline additive + protected,0.41080529,0.24081056,0.24108417,1.0435784,0.023638069,Spline additive,Histogram boosting
+Adult,Spline additive minus age,0.39097495,0.24081056,0.24079886,1.0306797,0.019676673,Spline additive,Histogram boosting
+Adult,Histogram boosting + protected,0.43130716,0.24081056,0.24079886,0.98966547,-0.00063210028,Spline additive,Histogram boosting
+Adult,Histogram boosting minus age,0.40463651,0.24081056,0.24079886,1.0065399,0.0018842125,Spline additive,Histogram boosting
+Adult,Direct tree 8,0.32201154,0.24081056,0.39885877,1.006458,0.010516956,Spline additive,Histogram boosting
+Adult,Hard distillation 8,0.20624222,0.24081056,0.27817404,0.67503684,-0.23854095,Spline additive,Histogram boosting
+Adult,Soft distillation 8,0.38485079,0.24081056,0.32239658,0.99240771,0.0075232433,Spline additive,Histogram boosting
+Adult,Direct tree 16,0.4146182,0.24081056,0.29243937,1.0054927,-0.0093613876,Spline additive,Histogram boosting
+Adult,Hard distillation 16,0.37401183,0.24081056,0.24736091,0.61088975,-0.26390793,Spline additive,Histogram boosting
+Adult,Soft distillation 16,0.39068018,0.24081056,0.27360913,0.9766839,-0.010431524,Spline additive,Histogram boosting
+Adult,Direct tree 32,0.35919637,0.24081056,0.28958631,0.98163135,-0.022378238,Spline additive,Histogram boosting
+Adult,Hard distillation 32,0.38459893,0.24081056,0.24336662,0.56838261,-0.24589439,Spline additive,Histogram boosting
+Adult,Soft distillation 32,0.36860482,0.24081056,0.2850214,0.94970052,-0.016770039,Spline additive,Histogram boosting

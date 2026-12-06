@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+/runs/
+/income_input_cache/
+/Income_Model_Audit_*/
+/Income_Model_Audit_*_Results.zip
+/data/raw/

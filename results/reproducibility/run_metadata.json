@@ -1,0 +1,36 @@
+{
+  "profile": "full",
+  "seed": 260619,
+  "states_development": [
+    "CA",
+    "TX"
+  ],
+  "states_geographic_holdout": [
+    "FL",
+    "NY"
+  ],
+  "acs_years": [
+    2018,
+    2022
+  ],
+  "acs_per_state_year_cap": 20000,
+  "bootstrap_draws": 500,
+  "minimum_positive_negative_count_for_group_rates": 50,
+  "auc_margin": 0.01,
+  "tree_budgets": [
+    8,
+    16,
+    32
+  ],
+  "primary_tree_budget": 16,
+  "software": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0"
+  },
+  "pipeline_elapsed_seconds_before_zip": 279.59
+}

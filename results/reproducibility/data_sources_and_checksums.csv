@@ -1,0 +1,10 @@
+file,url,sha256,bytes,eligible_rows,sampled_rows
+adult.zip,https://archive.ics.uci.edu/static/public/2/adult.zip,7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb,620237,NA,NA
+acs_2018_CA.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_pca.zip,6194ade52892ddb0e41903f7d3b49399842f08eeebd42e6b19ee8e417affbf79,67233615,195665,20000
+acs_2018_TX.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_ptx.zip,4a337dd96f2b54ece03934a0125c493627abe3b6e6a4de766f96ccc802e8dfa9,47257733,135924,20000
+acs_2018_FL.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_pfl.zip,3a5bf5862db3a6b4988d36b7ed7da33fb7772bfd06cd7c731896baa2d7e9f2e1,36113996,98925,20000
+acs_2018_NY.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_pny.zip,e7ff5ef8cf81e6422a216dbb33b8d7fc9ecc4df49252cccd4e82f6784db3e80a,34958982,103021,20000
+acs_2022_CA.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2022/1-Year/csv_pca.zip,d0dbb64b69c778af0ee9e24eec259c1609f923a747b3bddc7d64c40a104c7f90,69416422,200577,20000
+acs_2022_TX.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2022/1-Year/csv_ptx.zip,a336d0b4168a919825304f76c070dd8421b957f447249f2daa530c2fcdc7a346,51703754,147960,20000
+acs_2022_FL.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2022/1-Year/csv_pfl.zip,e9a2156b9bb0aaa34e284e17984ac89a4480bf08058e6f0c323d1af043ec140a,38968213,105059,20000
+acs_2022_NY.zip,https://www2.census.gov/programs-surveys/acs/data/pums/2022/1-Year/csv_pny.zip,53dbd3ba4bace0ecda5654cc13fd0e9012c1a135a432a745078f6fb9650400c8,36188442,104624,20000

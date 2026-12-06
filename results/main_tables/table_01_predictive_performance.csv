@@ -1,0 +1,26 @@
+benchmark,domain,cohort,model,role,n,prevalence,roc_auc,average_precision,brier,selection_rate,accuracy,compact,reference,delta_auc,ci_low,ci_high,margin,within_margin_with_interval
+ACS,ACS within-source,pooled,Logistic,Candidate,7969,0.38524282,0.86455236,0.77705576,0.14452145,0.38423893,0.79344962,Spline additive,Histogram boosting,-0.0043474271,-0.0066429685,-0.0020478121,0.01,True
+ACS,ACS within-source,pooled,Spline additive,Compact champion,7969,0.38524282,0.87719198,0.80431501,0.13793562,0.38474087,0.80323755,Spline additive,Histogram boosting,-0.0043474271,-0.0066429685,-0.0020478121,0.01,True
+ACS,ACS within-source,pooled,Pruned tree,Candidate,7969,0.38524282,0.8462565,0.74837804,0.15342405,0.45727193,0.76157611,Spline additive,Histogram boosting,-0.0043474271,-0.0066429685,-0.0020478121,0.01,True
+ACS,ACS within-source,pooled,Histogram boosting,Ensemble reference,7969,0.38524282,0.88153941,0.81239394,0.13541267,0.38825449,0.80574727,Spline additive,Histogram boosting,-0.0043474271,-0.0066429685,-0.0020478121,0.01,True
+ACS,ACS within-source,pooled,Random forest,Candidate,7969,0.38524282,0.87540604,0.80149082,0.1393386,0.39151713,0.79846907,Spline additive,Histogram boosting,-0.0043474271,-0.0066429685,-0.0020478121,0.01,True
+ACS,ACS geographic,pooled,Logistic,Candidate,40000,0.371825,0.85194302,0.75162999,0.15273974,0.412425,0.7755,Spline additive,Histogram boosting,-0.003491104,-0.0045533354,-0.0023743223,0.01,True
+ACS,ACS geographic,pooled,Spline additive,Compact champion,40000,0.371825,0.86215405,0.77601432,0.14700278,0.40145,0.782875,Spline additive,Histogram boosting,-0.003491104,-0.0045533354,-0.0023743223,0.01,True
+ACS,ACS geographic,pooled,Pruned tree,Candidate,40000,0.371825,0.82191988,0.70853145,0.16405919,0.473825,0.73635,Spline additive,Histogram boosting,-0.003491104,-0.0045533354,-0.0023743223,0.01,True
+ACS,ACS geographic,pooled,Histogram boosting,Ensemble reference,40000,0.371825,0.86564516,0.78369633,0.14532518,0.403125,0.7851,Spline additive,Histogram boosting,-0.003491104,-0.0045533354,-0.0023743223,0.01,True
+ACS,ACS geographic,pooled,Random forest,Candidate,40000,0.371825,0.85588515,0.76958443,0.14994129,0.4025,0.776725,Spline additive,Histogram boosting,-0.003491104,-0.0045533354,-0.0023743223,0.01,True
+ACS,ACS temporal,pooled,Logistic,Candidate,40000,0.453975,0.85578547,0.8123145,0.15630774,0.4056,0.776075,Spline additive,Histogram boosting,-0.0049172826,-0.005929173,-0.003895052,0.01,True
+ACS,ACS temporal,pooled,Spline additive,Compact champion,40000,0.453975,0.87035843,0.83767166,0.14862697,0.406625,0.7841,Spline additive,Histogram boosting,-0.0049172826,-0.005929173,-0.003895052,0.01,True
+ACS,ACS temporal,pooled,Pruned tree,Candidate,40000,0.453975,0.83835307,0.78906639,0.16532885,0.47695,0.755725,Spline additive,Histogram boosting,-0.0049172826,-0.005929173,-0.003895052,0.01,True
+ACS,ACS temporal,pooled,Histogram boosting,Ensemble reference,40000,0.453975,0.87527571,0.84428014,0.14581854,0.4072,0.788575,Spline additive,Histogram boosting,-0.0049172826,-0.005929173,-0.003895052,0.01,True
+ACS,ACS temporal,pooled,Random forest,Candidate,40000,0.453975,0.86655212,0.8348006,0.15079329,0.407625,0.7808,Spline additive,Histogram boosting,-0.0049172826,-0.005929173,-0.003895052,0.01,True
+ACS,ACS joint,pooled,Logistic,Candidate,40000,0.44505,0.84078632,0.78856452,0.16178268,0.43725,0.76235,Spline additive,Histogram boosting,-0.0035983977,-0.004633495,-0.0024867127,0.01,True
+ACS,ACS joint,pooled,Spline additive,Compact champion,40000,0.44505,0.85252847,0.81036837,0.15631978,0.4269,0.76985,Spline additive,Histogram boosting,-0.0035983977,-0.004633495,-0.0024867127,0.01,True
+ACS,ACS joint,pooled,Pruned tree,Candidate,40000,0.44505,0.81340095,0.75201224,0.17539056,0.49145,0.73275,Spline additive,Histogram boosting,-0.0035983977,-0.004633495,-0.0024867127,0.01,True
+ACS,ACS joint,pooled,Histogram boosting,Ensemble reference,40000,0.44505,0.85612687,0.81594242,0.15454111,0.4254,0.77405,Spline additive,Histogram boosting,-0.0035983977,-0.004633495,-0.0024867127,0.01,True
+ACS,ACS joint,pooled,Random forest,Candidate,40000,0.44505,0.84589483,0.80275408,0.16007873,0.422025,0.763475,Spline additive,Histogram boosting,-0.0035983977,-0.004633495,-0.0024867127,0.01,True
+Adult,Adult official,pooled,Logistic,Candidate,16281,0.23622628,0.90362929,0.75699592,0.10281809,0.2374547,0.84792089,Spline additive,Histogram boosting,-0.01555248,-0.017618571,-0.013308857,0.01,False
+Adult,Adult official,pooled,Spline additive,Compact champion,16281,0.23622628,0.90988417,0.77565488,0.099143418,0.2365948,0.8511148,Spline additive,Histogram boosting,-0.01555248,-0.017618571,-0.013308857,0.01,False
+Adult,Adult official,pooled,Pruned tree,Candidate,16281,0.23622628,0.90127988,0.76594191,0.099023022,0.25889073,0.8465082,Spline additive,Histogram boosting,-0.01555248,-0.017618571,-0.013308857,0.01,False
+Adult,Adult official,pooled,Histogram boosting,Ensemble reference,16281,0.23622628,0.92543665,0.8221346,0.089062141,0.23806891,0.86499601,Spline additive,Histogram boosting,-0.01555248,-0.017618571,-0.013308857,0.01,False
+Adult,Adult official,pooled,Random forest,Candidate,16281,0.23622628,0.91575241,0.80452979,0.093674492,0.23751612,0.85559855,Spline additive,Histogram boosting,-0.01555248,-0.017618571,-0.013308857,0.01,False

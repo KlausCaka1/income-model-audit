@@ -1,0 +1,6 @@
+domain,benchmark,compact,reference,delta_auc,ci_low,ci_high,margin,within_margin_with_interval
+ACS within-source,ACS,Spline additive,Histogram boosting,-0.0043474271,-0.0066429685,-0.0020478121,0.01,True
+ACS geographic,ACS,Spline additive,Histogram boosting,-0.003491104,-0.0045533354,-0.0023743223,0.01,True
+ACS temporal,ACS,Spline additive,Histogram boosting,-0.0049172826,-0.005929173,-0.003895052,0.01,True
+ACS joint,ACS,Spline additive,Histogram boosting,-0.0035983977,-0.004633495,-0.0024867127,0.01,True
+Adult official,Adult,Spline additive,Histogram boosting,-0.01555248,-0.017618571,-0.013308857,0.01,False

@@ -1,0 +1,37 @@
+benchmark,model,coefficients,leaves,max_depth,trees,numeric_terms,categorical_terms
+ACS,Logistic,148,NA,NA,NA,3,4
+ACS,Spline additive,163,NA,NA,NA,3,4
+ACS,Pruned tree,NA,32,10,1,NA,NA
+ACS,Histogram boosting,NA,2250,13,150,NA,NA
+ACS,Random forest,NA,75748,16,90,NA,NA
+ACS,Spline additive + protected,174,NA,NA,NA,3,6
+ACS,Spline additive minus age,157,NA,NA,NA,2,4
+ACS,Histogram boosting + protected,NA,2250,14,150,NA,NA
+ACS,Histogram boosting minus age,NA,2250,13,150,NA,NA
+ACS,Direct tree 8,NA,8,5,1,NA,NA
+ACS,Hard distillation 8,NA,8,4,1,NA,NA
+ACS,Soft distillation 8,NA,8,5,1,NA,NA
+ACS,Direct tree 16,NA,16,6,1,NA,NA
+ACS,Hard distillation 16,NA,16,6,1,NA,NA
+ACS,Soft distillation 16,NA,16,6,1,NA,NA
+ACS,Direct tree 32,NA,32,9,1,NA,NA
+ACS,Hard distillation 32,NA,32,10,1,NA,NA
+ACS,Soft distillation 32,NA,32,11,1,NA,NA
+Adult,Logistic,78,NA,NA,NA,5,5
+Adult,Spline additive,103,NA,NA,NA,5,5
+Adult,Pruned tree,NA,32,13,1,NA,NA
+Adult,Histogram boosting,NA,4650,23,150,NA,NA
+Adult,Random forest,NA,47254,16,90,NA,NA
+Adult,Spline additive + protected,110,NA,NA,NA,5,7
+Adult,Spline additive minus age,97,NA,NA,NA,4,5
+Adult,Histogram boosting + protected,NA,4650,23,150,NA,NA
+Adult,Histogram boosting minus age,NA,4650,25,150,NA,NA
+Adult,Direct tree 8,NA,8,5,1,NA,NA
+Adult,Hard distillation 8,NA,8,5,1,NA,NA
+Adult,Soft distillation 8,NA,8,6,1,NA,NA
+Adult,Direct tree 16,NA,16,7,1,NA,NA
+Adult,Hard distillation 16,NA,16,8,1,NA,NA
+Adult,Soft distillation 16,NA,16,10,1,NA,NA
+Adult,Direct tree 32,NA,32,12,1,NA,NA
+Adult,Hard distillation 32,NA,32,12,1,NA,NA
+Adult,Soft distillation 32,NA,32,12,1,NA,NA

@@ -1,0 +1,13 @@
+question,placement,filename,content
+RQ1,Main,figure_01_paired_auc_by_shift.pdf,Compact minus ensemble ROC-AUC by domain
+RQ1,Main,table_01_predictive_performance.csv,Predictive utility and locked model contrasts
+RQ1,Supplement,figure_s01_family_specific_complexity.pdf,Model-family structural complexity
+RQ1,Supplement,table_s01_model_structure.csv,Complete structural measures
+RQ2,Main,figure_02_subgroup_error_differences.pdf,Paired group FNR and FPR differences
+RQ2,Main,table_02_subgroup_error_and_calibration.csv,"Support, rate differences and calibration"
+RQ2,Supplement,figure_s02_protected_and_age_sensitivity.pdf,Protected-feature and age sensitivity
+RQ2,Supplement,table_s02_feature_ablations.csv,Detailed ablation results
+RQ3,Main,figure_03_distillation_budget_tradeoffs.pdf,Decision fidelity and true-label utility
+RQ3,Main,table_03_surrogate_utility_and_fidelity.csv,Performance at matched tree budgets
+RQ3,Supplement,figure_s03_disagreement_near_threshold.pdf,Disagreement by margin and subgroup
+RQ3,Supplement,table_s03_disagreements_by_group_and_margin.csv,Detailed subgroup disagreement
